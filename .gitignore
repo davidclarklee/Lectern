@@ -1,0 +1,13 @@
+# Python cache (created when the fetcher runs; must not end up in the package)
+__pycache__/
+*.pyc
+
+# Test output and transcripts
+*.docx
+transcript_*.txt
+*-Study-Guide.md
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini
